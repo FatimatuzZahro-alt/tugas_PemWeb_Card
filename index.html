@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #8ab1ec 0%, #f498f1 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            position: relative
+        }
+
+        .profile-card {
+            background-color: #ffffff;
+            width: 350px;
+            border-radius: 20px;
+            align-items: center;
+            border: 3px solid #7d8fe0; 
+            margin: 0px;
+            box-shadow: 0 10px 30px rgba(214, 32, 32, 0.3);
+            overflow: hidden;
+        }
+
+        #card-title {
+            background: linear-gradient(12deg, #5571ec 0%, #f152f4 100%);
+            color: white;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 19px 0;
+            padding-bottom: 1px;
+            letter-spacing: 2px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #5571ec 0%, #f152f4 100%);
+            /* PADDING untuk ruang di dalam */
+            padding: 40px 20px 20px 20px;
+            text-align: center;
+        }
+
+        /* Profile Image - Box Model pada gambar */
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            /* BORDER pada gambar */
+            border: 4px solid white;
+            /* MARGIN untuk jarak dari elemen lain */
+            margin: 0 auto 15px auto;
+            display: block;
+            object-fit: cover;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Name Styling */
+        .profile-name {
+            color: rgb(8, 34, 63);
+            font-size: 30px;
+            font-weight: bold;
+            /* MARGIN bawah */
+            margin-bottom: 5px;
+        }
+
+        /* Job Title */
+        .profile-title {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 14px;
+            /* MARGIN bawah */
+            margin-bottom: 0;
+        }
+
+        /* Card Body - Info Section */
+        .body-card {
+            /* PADDING untuk konten di dalam */
+            padding: 25px;
+        }
+
+        .bio {
+            color: #667eea;
+            font-size: 14px;
+            line-height: 1.5;
+            text-align: center;
+            /* MARGIN bawah */
+            margin-bottom: 20px;
+            /* PADDING untuk ruang dalam */
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            /* BORDER tipis */
+            border: 1px solid #d8e3ef;
+        }
+
+        /* Info Items */
+        .info-item {
+            display: flex;
+            align-items: center;
+            /* PADDING untuk setiap item */
+            padding: 12px;
+            /* MARGIN antar item */
+            margin-bottom: 10px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            /* BORDER kiri sebagai aksen */
+            border-left: 4px solid #667eea;
+        }
+
+        .info-item i {
+            color: #667eea;
+            font-size: 18px;
+            width: 25px;
+            /* MARGIN kanan untuk jarak dari teks */
+            margin-right: 15px;
+        }
+
+        .info-item span {
+            color: #333;
+            font-size: 14px;
+        }
+
+        /* Social Media Section */
+        .social-media {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            /* PADDING atas */
+            padding-top: 20px;
+            /* MARGIN atas */
+            margin-top: 20px;
+            /* BORDER atas sebagai pemisah */
+            border-top: 2px solid #e9ecef;
+        }
+
+        /* Social Media Icons */
+        .social-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* BORDER untuk setiap icon */
+            border: 2px solid #667eea;
+            color: #667eea;
+            font-size: 20px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            /* PADDING untuk ukuran area klik */
+            padding: 0;
+        }
+
+        /* Hover effect menggunakan pseudo-class selector */
+        .social-icon:hover {
+            background-color: #667eea;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Type Selector untuk paragraph */
+        p {
+            margin: 0;
+        }
+
+        /* Class Selector untuk highlight text */
+        .highlight {
+            color: #667eea;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div id="card-title">PERSONAL PROFILE</div>
+
+        <div class="header">
+            <img src="fatim.jpg"
+                alt="Foto Fatimatuz Zahro"
+                class="profile-image">
+            <h2 class="profile-name">Fatimatuz Zahro</h2>
+            <p class="profile-role">Web Developer</p>
+    </div>
+
+    <div class="body-card">
+        <div class="bio">
+            <p>
+                Halo! Saya Fatimatuz Zahro, seorang pengembang web yang bersemangat dengan bakat untuk membuat situs web yang indah dan fungsional. Dengan dasar yang kuat dalam HTML, CSS, dan JavaScript, saya menikmati menghidupkan ide-ide di dunia digital.
+            </p>
+        </div>
+
+        <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <span>+62 812-3456-7890</span>
+        </div>
+
+        <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Tegal, Indonesia</span>
+        </div>
+
+        <div class="info-item">
+            <i class="fas fa-briefcase"></i>
+            <span>Mahasiswa IT Semester 3</span>
+        </div>
+
+        <div class="social-media">
+            <a href="https://www.instagram.com/zahr0_0.29/" class="social-icon" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://github.com/FatimatuzZahro-alt" class="social-icon" title="github">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.tiktok.com/@zahr0_o.29" class="social-icon" title="tiktok">
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
